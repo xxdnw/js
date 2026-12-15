@@ -1,0 +1,20 @@
+payload:
+  - DOMAIN-SUFFIX,skycdp.com
+  - DOMAIN-SUFFIX,amagi.tv
+  - DOMAIN-SUFFIX,cbsnews.com
+  - DOMAIN-SUFFIX,fast.nbcuni.com
+  - DOMAIN-SUFFIX,thehlive.com
+  - DOMAIN-SUFFIX,ftven.fr
+  - DOMAIN-SUFFIX,franceinfo.fr
+  - DOMAIN-SUFFIX,sky.com
+  - DOMAIN-SUFFIX,tvb.com
+  - DOMAIN-SUFFIX,i9.ee
+  - DOMAIN,prd-vcache.edge-global.akamai.tvb.com
+  - DOMAIN,vs-hls-push-ww-live.akamaized.net
+  - DOMAIN,66e4bbba.wurl.com
+  - DOMAIN,d2e1asnsl7br7b.cloudfront.net
+  - DOMAIN,n24-cdn-live-ybc.ntv.co.jp
+  - DOMAIN,0b73ace69ebb45eaa249bb87837cb958.mediatailor.us-west-2.amazonaws.com
+  - DOMAIN,freqsyndlin.redbull.com
+  - DOMAIN,cbsn-us.cbsnstream.cbsnews.com
+  - DOMAIN,live-hls-web-aje-gcp.thehlive.com
